@@ -3,12 +3,41 @@ import "./App.css";
 
 function App() {
   return (
-    <div className="h-screen flex  flex-col text-white font-semibold ">
-      <div className="bg-green-500 h-25  w-25">Mobile Apps</div>
-      <div className="bg-red-500  w-25 h-25">Web Apps </div>
-      <div className="bg-blue-500 h-25 w-25">VR Apps</div>
-      <div className="bg-indigo-500 text-white m-4 w-20 p-2 rounded font-semibold hover:bg-blue-700 cursor-pointer">
-        <button>Click Me</button>
+    <div class="bg-gray-900 flex justify-center items-center min-h-screen">
+      <div class="bg-gray-700 rounded-lg p-8 shadow-2xl max-w-sm w-full">
+        <h2 class="text-center text-3xl text-white mb-6 font-bold">Login</h2>
+        <form>
+          <div class="mb-4">
+            <label class="block text-sm font-medium text-gray-300 mb-2" for="">
+              Email
+            </label>
+            <input
+              class="w-full px-3 py-2 bg-gray-600 border-gray-700 rounded-md text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+              type="email"
+              name=""
+              placeholder="Email"
+              id=""
+            />
+          </div>
+          <div class="mb-6">
+            <label class="block text-sm font-medium text-gray-300 mb-2" for="">
+              Password
+            </label>
+            <input
+              class="w-full px-3 py-2 bg-gray-600 border-gray-700 rounded-md text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
+              type="password"
+              name=""
+              placeholder="password"
+              id=""
+            />
+          </div>
+          <button
+            class="w-full bg-blue-600 text-white py-2 rounded-md hover:bg-blue-700 shadow-2xl"
+            type="submit"
+          >
+            Login
+          </button>
+        </form>
       </div>
     </div>
   );
